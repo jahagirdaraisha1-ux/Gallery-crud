@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Photography Portfolio Manager</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+
+    <div class="container py-5">
+
+        <h1 class="text-center mb-2">Photography Portfolio</h1>
+        <p class="text-center subtitle mb-5">
+            Capture your beautiful memories
+        </p>
+
+        <!-- Photography Form -->
+
+        <div class="photo-form p-4 mb-5">
+
+            <h3 class="mb-4">Add Your Photograph</h3>
+
+            <form id="photoForm">
+
+                <div class="form-group">
+                    <label for="photoTitle">Photo Title</label>
+                    <input type="text" id="photoTitle"
+                        class="form-control"
+                        placeholder="Enter photo title" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="photoUrl">Image URL</label>
+                    <input type="url" id="photoUrl"
+                        class="form-control"
+                        placeholder="Enter image URL" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="photoCategory">Category</label>
+
+                    <select id="photoCategory" class="form-control" required>
+                        <option value="">Select Category</option>
+                        <option value="Nature">Nature</option>
+                        <option value="Portrait">Portrait</option>
+                        <option value="Wedding">Wedding</option>
+                        <option value="Travel">Travel</option>
+                        <option value="Street">Street</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="photoDescription">Description</label>
+                    <textarea id="photoDescription"
+                        class="form-control"
+                        placeholder="Write photo description"
+                        rows="3" required></textarea>
+                </div>
+
+                <button type="submit" id="addPhotoBtn"
+                    class="btn btn-primary">
+                    Add Photograph
+                </button>
+
+                <button type="button" id="updatePhotoBtn"
+                    class="btn btn-success d-none">
+                    Update Photograph
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- Search and Filter -->
+
+        <div class="row mb-4">
+
+            <div class="col-md-6 mb-3">
+                <input type="text" id="searchControl"
+                    class="form-control"
+                    placeholder="Search photographs...">
+            </div>
+
+            <div class="col-md-6 mb-3">
+                <select id="filterControl" class="form-control">
+                    <option value="All">All Categories</option>
+                    <option value="Nature">Nature</option>
+                    <option value="Portrait">Portrait</option>
+                    <option value="Wedding">Wedding</option>
+                    <option value="Travel">Travel</option>
+                    <option value="Street">Street</option>
+                </select>
+            </div>
+
+        </div>
+
+        <!-- Photography Cards -->
+
+        <h3 class="mb-4">My Gallery</h3>
+
+        <div class="row" id="photContainer"></div>
+
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./assets/js/app.js"></script>
+
+</body>
+</html>
