@@ -27,7 +27,21 @@ let photosArr = [
         photoCategory: "Nature",
         photoDescription: "Beautiful green mountains",
         photoId: "122"
-    }
+    },
+    {
+    photoTitle: "Magical Sunset",
+    photoUrl: "https://images.unsplash.com/photo-1472120435266-53107fd0c44a?w=600",
+    photoCategory: "Nature",
+    photoDescription: "A beautiful sunset with amazing sky colors",
+    photoId: "123"
+},
+{
+    photoTitle: "Beautiful Waterfall",
+    photoUrl: "https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=600",
+    photoCategory: "Nature",
+    photoDescription: "Peaceful waterfall surrounded by green forest",
+    photoId: "124"
+}
 ];
     
 
